@@ -49,11 +49,22 @@ test("setup does not accept a key as an argument or overwrite an existing .env",
   }
 })
 
-test("setup refuses to create a key file that Git would include", async t => {
+test("setup refuses unignored and tracked key files, even after adding an ignore rule", async t => {
   const { cwd, run } = project(t)
-  execFileSync("git", ["init", "-q"], { cwd })
-  await assert.rejects(run(["setup"], { GIT_CONFIG_GLOBAL: "/dev/null" }), /Add .env to .gitignore/)
+  const env = { GIT_CONFIG_GLOBAL: "/dev/null", GIT_CONFIG_NOSYSTEM: "1" }
+  execFileSync("git", ["init", "-q"], { cwd, env })
+  await assert.rejects(run(["setup"], env), /Cannot confirm/)
   assert.deepEqual(readdirSync(cwd), [".git"])
+  writeFileSync(join(cwd, ".env"), "")
+  execFileSync("git", ["add", ".env"], { cwd, env })
+  writeFileSync(join(cwd, ".gitignore"), ".env\n")
+  await assert.rejects(run(["setup"], env), /Cannot confirm/)
+})
+
+test("setup refuses to create a file when Git cannot check it", async t => {
+  const { cwd, run } = project(t)
+  await assert.rejects(run(["setup"], { PATH: cwd }), /Cannot confirm/)
+  assert.deepEqual(readdirSync(cwd), [])
 })
 
 test("cities and a newsletter dry run only make free market requests", async t => {

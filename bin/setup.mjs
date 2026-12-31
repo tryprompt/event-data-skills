@@ -8,8 +8,12 @@ function stop(message) {
   process.exitCode = 1
 }
 
-function git(...args) {
-  return spawnSync("git", args, { stdio: "ignore" }).status
+function keyFileIsPrivate() {
+  const { status, stderr } = spawnSync("git", ["check-ignore", "-q", "--", ".env"], {
+    encoding: "utf8",
+    env: { ...process.env, LC_ALL: "C" },
+  })
+  return status === 0 || (status === 128 && stderr.startsWith("fatal: not a git repository (or any of the parent directories)"))
 }
 
 async function hiddenKey() {
@@ -32,11 +36,11 @@ export async function saveKey() {
     console.log("PROMPT_API_KEY is already set in your environment. No file changed.")
     return
   }
+  if (!keyFileIsPrivate()) {
+    return stop("Cannot confirm that Git ignores .env. Set PROMPT_API_KEY in your environment, or ensure .env is untracked and ignored before rerunning setup.")
+  }
   if (existsSync(".env")) {
     return stop("This folder already has a .env file. Add or update PROMPT_API_KEY in that file and keep it out of Git.")
-  }
-  if (git("rev-parse", "--is-inside-work-tree") === 0 && git("check-ignore", "-q", "--", ".env") !== 0) {
-    return stop("Git could publish your key. Add .env to .gitignore and rerun setup.")
   }
   if (!process.stdin.isTTY) return stop("Run setup in an interactive terminal or set PROMPT_API_KEY in your environment.")
   try {

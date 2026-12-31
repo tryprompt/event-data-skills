@@ -2,15 +2,15 @@
 
 Compare dates for a show, check ticket prices or draft a local newsletter. Run these seven skills in your terminal or with Claude Code, Codex or Cursor.
 
-## Try a report
+## Try a free report
 
-Try it with sample events. You need [Node.js 22.20+](https://nodejs.org/) and Git. No account or key required.
+Compare five Saturdays using made-up events. All you need is [Node.js 22.20+](https://nodejs.org/) and Git.
 
 ```sh
 npx tryprompt/event-data-skills sample
 ```
 
-**Which Saturday has fewer events?** The [sample report](examples/date-clash-checker.md) shows two on 6 February and four on 23 January. Open `prompt-reports/date-clash-checker/sample.html` or use the Markdown and CSV files alongside it.
+The [sample report](examples/date-clash-checker.md) finds **two events on 6 February and four on 23 January**. Open `prompt-reports/date-clash-checker/sample.html` or use the Markdown and CSV files alongside it.
 
 ## Install in your AI assistant
 
@@ -18,7 +18,7 @@ npx tryprompt/event-data-skills sample
 npx skills add tryprompt/event-data-skills
 ```
 
-Select your assistant and `date-clash-checker`, then ask it a question.
+Select your assistant and all seven skills. Start with this question.
 
 > Use sample events to compare five Saturdays. Which date would you pick for a club night, and why?
 
@@ -31,17 +31,17 @@ Select your assistant and `date-clash-checker`, then ask it a question.
 | Which artists are playing near Amsterdam next weekend? | [Artists nearby](examples/artist-nearby.md) |
 | Draft a guide to this week's live music, with times and links. | [Newsletter](examples/whats-on-newsletter.md) |
 
-## Use live listings
+## Save your API key
 
-**Public API access is pending.** The samples use invented events.
+**Public API access is pending.** All seven samples work without a key.
 
-Already have a key? Add `.env` to `.gitignore` and run setup in your project folder.
+If you already have a key, run setup in your project folder. In Git projects, first make sure `.env` is untracked and listed in `.gitignore`.
 
 ```sh
 npx tryprompt/event-data-skills setup
 ```
 
-Paste the key at the hidden setup prompt, never in chat. Setup creates `.env`. If it already exists, add `PROMPT_API_KEY=your_key_here` directly to that file.
+Paste the key at the hidden prompt, never in chat. Setup saves `PROMPT_API_KEY` in a new `.env` file. If you already have a private `.env`, add `PROMPT_API_KEY=your_key_here` there instead.
 
 Check your key and preview the cost of an Amsterdam newsletter for free.
 
