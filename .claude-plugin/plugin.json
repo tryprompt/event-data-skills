@@ -1,0 +1,8 @@
+{
+  "name": "event-data-skills",
+  "version": "0.1.0",
+  "description": "Reports on what is on in a city: which evenings to plan for, which night to pick, what to charge, when to announce, what sold out, which artists are nearby, and a week of events for a newsletter.",
+  "author": { "name": "Prompt" },
+  "homepage": "https://github.com/tryprompt/event-data-skills",
+  "license": "MIT"
+}

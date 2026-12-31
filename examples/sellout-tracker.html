@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Sell-out tracker</title><style>:root{color-scheme:light dark;--line:light-dark(#ddd,#444);--quiet:light-dark(#5c5c5c,#aaa)}
+body{font:16px/1.55 system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1.25rem}
+h1{font-size:1.8rem;line-height:1.2}h2{font-size:1.15rem;margin-top:2.25rem}
+.answer{font-size:1.2rem}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:.45rem .75rem .45rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+.n{text-align:right;font-variant-numeric:tabular-nums}footer,.limits,.scope{color:var(--quiet);font-size:.9rem}</style></head><body><main>
+<h1>Sell-out tracker</h1><p class="scope">A made-up city, to show what this report looks like.</p><p class="answer">4 changes noticed on Wednesday 6 January. 7 of the 35 events that say how tickets are going are sold out.</p>
+<h2>Noticed on Wednesday 6 January</h2><div class="scroll"><table><thead><tr><th scope="col">Event</th><th scope="col">Place</th><th scope="col">Date</th><th scope="col">What changed</th></tr></thead><tbody><tr><td><a href="https://example.com/hollow-orchard">Hollow Orchard</a></td><td>The Lantern Room</td><td>Friday 15 January</td><td>sold out</td></tr>
+<tr><td><a href="https://example.com/velvet-harbour">Velvet Harbour</a></td><td>The Quiet Engine</td><td>Friday 15 January</td><td>selling fast</td></tr>
+<tr><td><a href="https://example.com/second-letters">Second Letters</a></td><td>Basement Fern</td><td>Saturday 16 January</td><td>cancelled</td></tr>
+<tr><td><a href="https://example.com/copper-tides">Copper Tides</a></td><td>Heron Stage</td><td>Saturday 16 January</td><td>price €27.50, now €30.50</td></tr></tbody></table></div>
+<h2>Before that</h2><div class="scroll"><table><thead><tr><th scope="col">Noticed</th><th scope="col">Event</th><th scope="col">Place</th><th scope="col">Date</th><th scope="col">What changed</th></tr></thead><tbody><tr><td>Tuesday 5 January</td><td><a href="https://example.com/hollow-static">Hollow Static</a></td><td>Basement Fern</td><td>Friday 15 January</td><td>sold out</td></tr>
+<tr><td>Tuesday 5 January</td><td><a href="https://example.com/hollow-orchard">Hollow Orchard</a></td><td>The Lantern Room</td><td>Friday 15 January</td><td>selling fast</td></tr></tbody></table></div>
+<h2>Sold out now</h2><ul><li><a href="https://example.com/hollow-orchard">Hollow Orchard</a>, The Lantern Room, Friday 15 January, 9 days ahead</li>
+<li><a href="https://example.com/hollow-static">Hollow Static</a>, Basement Fern, Friday 15 January, 9 days ahead</li>
+<li><a href="https://example.com/distant-weather">Distant Weather</a>, The Lantern Room, Saturday 16 January, 10 days ahead</li>
+<li><a href="https://example.com/second-letters">Second Letters</a>, Marble Hall, Friday 22 January, 16 days ahead</li>
+<li><a href="https://example.com/midnight-harbour">Midnight Harbour</a>, The Lantern Room, Saturday 23 January, 17 days ahead</li>
+<li><a href="https://example.com/copper-weather">Copper Weather</a>, Warehouse Plum, Saturday 23 January, 17 days ahead</li>
+<li><a href="https://example.com/northern-signal">Northern Signal</a>, Heron Stage, Sunday 24 January, 18 days ahead</li></ul>
+<section class="limits"><h2>What this does not tell you</h2><ul><li>5 of the 40 events do not say how tickets are going.</li><li>A change is dated by the reading that noticed it. It happened some time after that event was last read.</li><li>An event that disappears from the listings, or moves outside these days, is not reported.</li><li>Sold out is what the source says. Tickets can still turn up in resale, which this does not follow.</li><li>It covers the listings Prompt Data holds, which is not everything on in the city.</li></ul></section>
+</main><footer>Made-up sample events: the places, prices and dates are invented. Made with sellout-tracker.</footer></body></html>

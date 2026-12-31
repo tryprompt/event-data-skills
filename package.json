@@ -1,0 +1,14 @@
+{
+  "name": "event-data-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.20" },
+  "scripts": {
+    "sample": "node skills/date-clash-checker/scripts/run.mjs --sample",
+    "new": "node tools/skills.mjs new",
+    "sync": "node tools/skills.mjs sync",
+    "test": "node --test test/*.test.mjs"
+  }
+}

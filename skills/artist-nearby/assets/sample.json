@@ -1,0 +1,2389 @@
+{
+ "options": {
+  "date": "2027-01-23",
+  "days": "3",
+  "within": "250",
+  "category": "club_nights",
+  "line-ups": true
+ },
+ "readings": [
+  {
+   "read_on": "2027-01-04",
+   "windows": [
+    {
+     "from": "2027-01-20",
+     "to": "2027-01-26",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-70000000001",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-20",
+       "start_at": "2027-01-20T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-06T09:00:00Z",
+       "last_changed_at": "2026-12-06T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Velvet Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Midnight Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000002",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-03T09:00:00Z",
+       "last_changed_at": "2026-12-03T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Hollow Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Electric Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000003",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-30T09:00:00Z",
+       "last_changed_at": "2026-11-30T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Hollow Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Slow Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000004",
+       "title": "Second Room",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/second-room",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-01T09:00:00Z",
+       "last_changed_at": "2026-12-01T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Distant Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Copper Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000005",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-31T09:00:00Z",
+       "last_changed_at": "2026-12-31T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Slow Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Slow Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000006",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-22T09:00:00Z",
+       "last_changed_at": "2026-12-22T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Copper Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Copper Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000007",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-04T09:00:00Z",
+       "last_changed_at": "2026-12-04T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Paper Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Hollow Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000008",
+       "title": "Second Room",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/second-room",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-12T09:00:00Z",
+       "last_changed_at": "2026-12-12T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Velvet Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Hollow Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000009",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-15T09:00:00Z",
+       "last_changed_at": "2026-12-15T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Second Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Golden Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000010",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-18T09:00:00Z",
+       "last_changed_at": "2026-12-18T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Distant Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Copper Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000011",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2027-01-04T09:00:00Z",
+       "last_changed_at": "2027-01-04T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Electric Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Paper Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-70000000012",
+       "title": "Second Room",
+       "market": "sample",
+       "start_date": "2027-01-26",
+       "start_at": "2027-01-26T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/second-room",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-29T09:00:00Z",
+       "last_changed_at": "2026-12-29T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Northern Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Electric Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      }
+     ],
+     "market": "sample",
+     "place": "Sample City",
+     "km": 0
+    },
+    {
+     "from": "2027-01-20",
+     "to": "2027-01-26",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-210000000001",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-21",
+       "start_at": "2027-01-21T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2027-01-02T09:00:00Z",
+       "last_changed_at": "2027-01-02T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Electric Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Slow Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-210000000002",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-21",
+       "start_at": "2027-01-21T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-29T09:00:00Z",
+       "last_changed_at": "2026-12-29T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Electric Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Plastic Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-210000000003",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2027-01-03T09:00:00Z",
+       "last_changed_at": "2027-01-03T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Electric Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Copper Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-210000000004",
+       "title": "Second Room",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/second-room",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-11T09:00:00Z",
+       "last_changed_at": "2026-12-11T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Golden Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Paper Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-210000000005",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-21T09:00:00Z",
+       "last_changed_at": "2026-12-21T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Copper Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Distant Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-210000000006",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-19T09:00:00Z",
+       "last_changed_at": "2026-12-19T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Electric Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Hollow Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-210000000007",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-26T09:00:00Z",
+       "last_changed_at": "2026-11-26T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Paper Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Distant Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      }
+     ],
+     "market": "sample",
+     "place": "Millford",
+     "km": 42
+    },
+    {
+     "from": "2027-01-20",
+     "to": "2027-01-26",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-330000000001",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-20",
+       "start_at": "2027-01-20T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-25T09:00:00Z",
+       "last_changed_at": "2026-12-25T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Hollow Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Golden Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000002",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-21",
+       "start_at": null,
+       "end_date": null,
+       "status": "cancelled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-24T09:00:00Z",
+       "last_changed_at": "2026-11-24T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Electric Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Slow Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000003",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-11T09:00:00Z",
+       "last_changed_at": "2026-12-11T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Distant Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Slow Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000004",
+       "title": "Second Room",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/second-room",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-02T09:00:00Z",
+       "last_changed_at": "2026-12-02T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Copper Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Plastic Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000005",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-22T09:00:00Z",
+       "last_changed_at": "2026-12-22T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Hollow Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Velvet Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000006",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-27T09:00:00Z",
+       "last_changed_at": "2026-11-27T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Plastic Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Second Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000007",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-25T09:00:00Z",
+       "last_changed_at": "2026-11-25T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Hollow Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Distant Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000008",
+       "title": "Second Room",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/second-room",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-18T09:00:00Z",
+       "last_changed_at": "2026-12-18T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Electric Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Plastic Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000009",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-08T09:00:00Z",
+       "last_changed_at": "2026-12-08T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Northern Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Plastic Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000010",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-28T09:00:00Z",
+       "last_changed_at": "2026-12-28T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Hollow Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Northern Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000011",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-11T09:00:00Z",
+       "last_changed_at": "2026-12-11T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Hollow Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Paper Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000012",
+       "title": "Second Room",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/second-room",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-03T09:00:00Z",
+       "last_changed_at": "2026-12-03T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Plastic Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Golden Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-330000000013",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-10T09:00:00Z",
+       "last_changed_at": "2026-12-10T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Northern Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Paper Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      }
+     ],
+     "market": "sample",
+     "place": "Northbridge",
+     "km": 96
+    },
+    {
+     "from": "2027-01-20",
+     "to": "2027-01-26",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-450000000001",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-20",
+       "start_at": null,
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-20T09:00:00Z",
+       "last_changed_at": "2026-12-20T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Velvet Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Distant Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-450000000002",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-21",
+       "start_at": "2027-01-21T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-13T09:00:00Z",
+       "last_changed_at": "2026-12-13T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Electric Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Velvet Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-450000000003",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-28T09:00:00Z",
+       "last_changed_at": "2026-11-28T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Hollow Signal",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Golden Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-450000000004",
+       "title": "Second Room",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/second-room",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-10T09:00:00Z",
+       "last_changed_at": "2026-12-10T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Northern Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Hollow Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-450000000005",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-22T09:00:00Z",
+       "last_changed_at": "2026-12-22T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Golden Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Slow Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-450000000006",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-24T09:00:00Z",
+       "last_changed_at": "2026-12-24T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Northern Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Distant Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-450000000007",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-22",
+       "start_at": "2027-01-22T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-21T09:00:00Z",
+       "last_changed_at": "2026-12-21T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Northern Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Plastic Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-450000000008",
+       "title": "Second Room",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/second-room",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-20T09:00:00Z",
+       "last_changed_at": "2026-12-20T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Electric Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Paper Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-450000000009",
+       "title": "Late Shift",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": null,
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/late-shift",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-15T09:00:00Z",
+       "last_changed_at": "2026-12-15T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Northern Weather",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Velvet Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-450000000010",
+       "title": "Open Till Six",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/open-till-six",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-27T09:00:00Z",
+       "last_changed_at": "2026-11-27T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Velvet Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Golden Orchard",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-450000000011",
+       "title": "Low Ceiling",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/low-ceiling",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-15T09:00:00Z",
+       "last_changed_at": "2026-12-15T09:00:00Z",
+       "extras": [
+        "lineup"
+       ],
+       "lineup": [
+        {
+         "name": "Golden Harbour",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        },
+        {
+         "name": "Copper Pigeons",
+         "day": null,
+         "starts_at": null,
+         "room": null,
+         "cancelled": false
+        }
+       ]
+      }
+     ],
+     "market": "sample",
+     "place": "Eastmere",
+     "km": 178
+    }
+   ]
+  }
+ ]
+}

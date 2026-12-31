@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Date clash checker</title><style>:root{color-scheme:light dark;--line:light-dark(#ddd,#444);--quiet:light-dark(#5c5c5c,#aaa)}
+body{font:16px/1.55 system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1.25rem}
+h1{font-size:1.8rem;line-height:1.2}h2{font-size:1.15rem;margin-top:2.25rem}
+.answer{font-size:1.2rem}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:.45rem .75rem .45rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+.n{text-align:right;font-variant-numeric:tabular-nums}footer,.limits,.scope{color:var(--quiet);font-size:.9rem}</style></head><body><main>
+<h1>Date clash checker</h1><p class="scope">A made-up city, to show what this report looks like.</p><p class="answer">Saturday 23 January is an ordinary Saturday, with 4 events listed. Next to it, of the 4 other Saturdays compared: 3 about as busy and 1 quieter (Saturday 6 February with 2).</p>
+<h2>Saturdays compared</h2><div class="scroll"><table><thead><tr><th scope="col">Night</th><th scope="col" class="n">Events</th><th scope="col" class="n">Places</th><th scope="col" class="n">Sold out</th><th scope="col" class="n">Days from now</th></tr></thead><tbody><tr><td>Saturday 9 January</td><td class="n">4</td><td class="n">4</td><td class="n">1</td><td class="n">5</td></tr>
+<tr><td>Saturday 16 January</td><td class="n">5</td><td class="n">5</td><td class="n">1</td><td class="n">12</td></tr>
+<tr><td>Saturday 23 January (yours)</td><td class="n">4</td><td class="n">4</td><td class="n">0</td><td class="n">19</td></tr>
+<tr><td>Saturday 30 January</td><td class="n">5</td><td class="n">5</td><td class="n">1</td><td class="n">26</td></tr>
+<tr><td>Saturday 6 February</td><td class="n">2</td><td class="n">2</td><td class="n">1</td><td class="n">33</td></tr></tbody></table></div>
+<h2>On Saturday 23 January</h2><div class="scroll"><table><thead><tr><th scope="col">Time</th><th scope="col">Event</th><th scope="col">Place</th><th scope="col">Kind</th><th scope="col">Price</th></tr></thead><tbody><tr><td>23:00</td><td><a href="https://example.com/midnight-garden">Midnight Garden</a></td><td>Dock Nine</td><td>disco</td><td>from €15</td></tr>
+<tr><td>23:00</td><td><a href="https://example.com/golden-parade">Golden Parade</a></td><td>Basement Fern</td><td>house</td><td>from €17.50</td></tr>
+<tr><td>not stated</td><td><a href="https://example.com/slow-orchard">Slow Orchard</a></td><td>Club Tangent</td><td>techno</td><td>from €12</td></tr>
+<tr><td>23:00</td><td><a href="https://example.com/midnight-harbour">Midnight Harbour</a></td><td>The Boiler Yard</td><td>house</td><td>€20</td></tr></tbody></table></div>
+<h2>On the other nights</h2><ul><li>Saturday 9 January, Distant Orchard (Dock Nine, sold out); Golden Signal (Warehouse Plum); Second Signal (Club Tangent); Distant Weather (The Boiler Yard)</li>
+<li>Saturday 16 January, Distant Orchard (The Lantern Room, sold out); Distant Machine (Dock Nine); Golden Mirrors (Basement Fern); Northern Harbour (Club Tangent); Second Orchard (The Boiler Yard)</li>
+<li>Saturday 30 January, Slow Garden (The Lantern Room); Plastic Harbour (Dock Nine, sold out); Hollow Signal (Basement Fern); Hollow Orchard (Warehouse Plum); Plastic Tides (Club Tangent)</li>
+<li>Saturday 6 February, Copper Letters (The Lantern Room, sold out); Paper Harbour (Dock Nine)</li></ul>
+<h2>Places in this report</h2><p>Basement Fern, Club Tangent, Dock Nine, The Boiler Yard, The Lantern Room, Warehouse Plum. A place you know can be missing because it had nothing listed that fits this question, because a night was not fully read, or because it is not one we can read. Check its own agenda.</p>
+<section class="limits"><h2>What this does not tell you</h2><ul><li>Later nights look quieter than they will be, because many events are not announced yet. Compare nights that are about as far away, and check again closer to the date.</li><li>Exhibitions, festivals and other runs are found on their first day only. One that opened earlier and is still on is not in it.</li><li>It does not know about holidays, school breaks or big matches elsewhere.</li><li>A count does not say how big an event is, or whether it draws the same crowd as yours. Read the list.</li><li>It compares only the kind of event that was asked for. Others may compete for the same evening.</li><li>It covers the listings Prompt Data holds, which is not everything on in the city.</li></ul></section>
+</main><footer>Made-up sample events: the places, prices and dates are invented. Made with date-clash-checker.</footer></body></html>

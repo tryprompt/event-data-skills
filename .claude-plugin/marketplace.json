@@ -1,0 +1,6 @@
+{
+  "name": "event-data-skills",
+  "description": "Reports on what is on in a city, made with Prompt Data.",
+  "owner": { "name": "Prompt" },
+  "plugins": [{ "name": "event-data-skills", "source": "./", "description": "Reports on what is on in a city, made with Prompt Data." }]
+}

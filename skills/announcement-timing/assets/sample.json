@@ -1,0 +1,2153 @@
+{
+ "options": {
+  "date": "2027-03-13"
+ },
+ "readings": [
+  {
+   "read_on": "2027-01-04",
+   "windows": [
+    {
+     "from": "2027-01-04",
+     "to": "2027-01-17",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-100000000001",
+       "title": "Paper Static",
+       "market": "sample",
+       "start_date": "2027-01-04",
+       "start_at": "2027-01-04T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "rock"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000008",
+        "name": "The Quiet Engine"
+       },
+       "url": "https://example.com/paper-static",
+       "source": {
+        "name": "The Quiet Engine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-18T09:00:00Z",
+       "last_changed_at": "2026-11-18T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000002",
+       "title": "Paper Signal",
+       "market": "sample",
+       "start_date": "2027-01-04",
+       "start_at": "2027-01-04T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1600,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "comedy",
+       "format": "performance",
+       "genres": [
+        "stand-up"
+       ],
+       "categories": [
+        "comedy"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000011",
+        "name": "The Side Door"
+       },
+       "url": "https://example.com/paper-signal",
+       "source": {
+        "name": "The Side Door",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-24T09:00:00Z",
+       "last_changed_at": "2026-11-24T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000003",
+       "title": "Velvet Harbour",
+       "market": "sample",
+       "start_date": "2027-01-05",
+       "start_at": "2027-01-05T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/velvet-harbour",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-03T09:00:00Z",
+       "last_changed_at": "2026-12-03T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000004",
+       "title": "Plastic Signal",
+       "market": "sample",
+       "start_date": "2027-01-05",
+       "start_at": "2027-01-05T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": null,
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "indie"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000009",
+        "name": "Heron Stage"
+       },
+       "url": "https://example.com/plastic-signal",
+       "source": {
+        "name": "Heron Stage",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-25T09:00:00Z",
+       "last_changed_at": "2026-11-25T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000005",
+       "title": "Hollow Static",
+       "market": "sample",
+       "start_date": "2027-01-07",
+       "start_at": "2027-01-07T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/hollow-static",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-21T09:00:00Z",
+       "last_changed_at": "2026-11-21T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000006",
+       "title": "Plastic Tides",
+       "market": "sample",
+       "start_date": "2027-01-07",
+       "start_at": null,
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": null,
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "pop"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000007",
+        "name": "Tin Roof Hall"
+       },
+       "url": "https://example.com/plastic-tides",
+       "source": {
+        "name": "Tin Roof Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-10-22T09:00:00Z",
+       "last_changed_at": "2026-10-22T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000007",
+       "title": "Golden Static",
+       "market": "sample",
+       "start_date": "2027-01-07",
+       "start_at": "2027-01-07T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 3200,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "indie"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000009",
+        "name": "Heron Stage"
+       },
+       "url": "https://example.com/golden-static",
+       "source": {
+        "name": "Heron Stage",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-10-28T09:00:00Z",
+       "last_changed_at": "2026-10-28T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000008",
+       "title": "Second Tides",
+       "market": "sample",
+       "start_date": "2027-01-07",
+       "start_at": "2027-01-07T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 2400,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "classical"
+       ],
+       "categories": [
+        "music",
+        "classical_opera"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000010",
+        "name": "Marble Hall"
+       },
+       "url": "https://example.com/second-tides",
+       "source": {
+        "name": "Marble Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-10-25T09:00:00Z",
+       "last_changed_at": "2026-10-25T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000009",
+       "title": "Copper Letters",
+       "market": "sample",
+       "start_date": "2027-01-07",
+       "start_at": "2027-01-07T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "comedy",
+       "format": "performance",
+       "genres": [
+        "stand-up"
+       ],
+       "categories": [
+        "comedy"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000011",
+        "name": "The Side Door"
+       },
+       "url": "https://example.com/copper-letters",
+       "source": {
+        "name": "The Side Door",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-10-26T09:00:00Z",
+       "last_changed_at": "2026-10-26T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000010",
+       "title": "Velvet Harbour",
+       "market": "sample",
+       "start_date": "2027-01-07",
+       "start_at": "2027-01-07T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": null,
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/velvet-harbour",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-25T09:00:00Z",
+       "last_changed_at": "2026-11-25T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000011",
+       "title": "Northern Static",
+       "market": "sample",
+       "start_date": "2027-01-08",
+       "start_at": "2027-01-08T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/northern-static",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-08T09:00:00Z",
+       "last_changed_at": "2026-12-08T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000012",
+       "title": "Velvet Signal",
+       "market": "sample",
+       "start_date": "2027-01-08",
+       "start_at": "2027-01-08T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/velvet-signal",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-20T09:00:00Z",
+       "last_changed_at": "2026-11-20T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000013",
+       "title": "Northern Mirrors",
+       "market": "sample",
+       "start_date": "2027-01-08",
+       "start_at": "2027-01-08T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/northern-mirrors",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-18T09:00:00Z",
+       "last_changed_at": "2026-11-18T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000014",
+       "title": "Electric Parade",
+       "market": "sample",
+       "start_date": "2027-01-08",
+       "start_at": "2027-01-08T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/electric-parade",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-03T09:00:00Z",
+       "last_changed_at": "2026-12-03T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000015",
+       "title": "Slow Harbour",
+       "market": "sample",
+       "start_date": "2027-01-08",
+       "start_at": "2027-01-08T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 2750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "indie"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000007",
+        "name": "Tin Roof Hall"
+       },
+       "url": "https://example.com/slow-harbour",
+       "source": {
+        "name": "Tin Roof Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-17T09:00:00Z",
+       "last_changed_at": "2026-11-17T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000016",
+       "title": "Distant Mirrors",
+       "market": "sample",
+       "start_date": "2027-01-08",
+       "start_at": "2027-01-08T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2750,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "rock"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000008",
+        "name": "The Quiet Engine"
+       },
+       "url": "https://example.com/distant-mirrors",
+       "source": {
+        "name": "The Quiet Engine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-10-30T09:00:00Z",
+       "last_changed_at": "2026-10-30T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000017",
+       "title": "Slow Static",
+       "market": "sample",
+       "start_date": "2027-01-08",
+       "start_at": "2027-01-08T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1600,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "comedy",
+       "format": "performance",
+       "genres": [
+        "stand-up"
+       ],
+       "categories": [
+        "comedy"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000011",
+        "name": "The Side Door"
+       },
+       "url": "https://example.com/slow-static",
+       "source": {
+        "name": "The Side Door",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-07T09:00:00Z",
+       "last_changed_at": "2026-11-07T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000018",
+       "title": "Paper Signal",
+       "market": "sample",
+       "start_date": "2027-01-08",
+       "start_at": "2027-01-08T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 2250,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/paper-signal",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-27T09:00:00Z",
+       "last_changed_at": "2026-11-27T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000019",
+       "title": "Distant Orchard",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/distant-orchard",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-26T09:00:00Z",
+       "last_changed_at": "2026-11-26T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000020",
+       "title": "Golden Signal",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/golden-signal",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-14T09:00:00Z",
+       "last_changed_at": "2026-12-14T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000021",
+       "title": "Second Signal",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/second-signal",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-20T09:00:00Z",
+       "last_changed_at": "2026-11-20T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000022",
+       "title": "Distant Weather",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/distant-weather",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-25T09:00:00Z",
+       "last_changed_at": "2026-11-25T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000023",
+       "title": "Midnight Parade",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": null,
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "rock"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000007",
+        "name": "Tin Roof Hall"
+       },
+       "url": "https://example.com/midnight-parade",
+       "source": {
+        "name": "Tin Roof Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-30T09:00:00Z",
+       "last_changed_at": "2026-11-30T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000024",
+       "title": "Copper Pigeons",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "pop"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000008",
+        "name": "The Quiet Engine"
+       },
+       "url": "https://example.com/copper-pigeons",
+       "source": {
+        "name": "The Quiet Engine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-02T09:00:00Z",
+       "last_changed_at": "2026-11-02T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000025",
+       "title": "Hollow Weather",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 3900,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "classical"
+       ],
+       "categories": [
+        "music",
+        "classical_opera"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000010",
+        "name": "Marble Hall"
+       },
+       "url": "https://example.com/hollow-weather",
+       "source": {
+        "name": "Marble Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-27T09:00:00Z",
+       "last_changed_at": "2026-11-27T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000026",
+       "title": "Paper Signal",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "comedy",
+       "format": "performance",
+       "genres": [
+        "stand-up"
+       ],
+       "categories": [
+        "comedy"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000011",
+        "name": "The Side Door"
+       },
+       "url": "https://example.com/paper-signal",
+       "source": {
+        "name": "The Side Door",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-23T09:00:00Z",
+       "last_changed_at": "2026-11-23T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000027",
+       "title": "Second Signal",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2250,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/second-signal",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-03T09:00:00Z",
+       "last_changed_at": "2026-11-03T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000028",
+       "title": "Hollow Letters",
+       "market": "sample",
+       "start_date": "2027-01-10",
+       "start_at": "2027-01-10T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1800,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "pop"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000008",
+        "name": "The Quiet Engine"
+       },
+       "url": "https://example.com/hollow-letters",
+       "source": {
+        "name": "The Quiet Engine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-30T09:00:00Z",
+       "last_changed_at": "2026-11-30T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000029",
+       "title": "Electric Pigeons",
+       "market": "sample",
+       "start_date": "2027-01-10",
+       "start_at": "2027-01-10T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": null,
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/electric-pigeons",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-02T09:00:00Z",
+       "last_changed_at": "2026-11-02T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000030",
+       "title": "Slow Letters",
+       "market": "sample",
+       "start_date": "2027-01-11",
+       "start_at": "2027-01-11T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1450,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "indie"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000009",
+        "name": "Heron Stage"
+       },
+       "url": "https://example.com/slow-letters",
+       "source": {
+        "name": "Heron Stage",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-07T09:00:00Z",
+       "last_changed_at": "2026-11-07T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000031",
+       "title": "Electric Parade",
+       "market": "sample",
+       "start_date": "2027-01-11",
+       "start_at": "2027-01-11T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": null,
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "classical"
+       ],
+       "categories": [
+        "music",
+        "classical_opera"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000010",
+        "name": "Marble Hall"
+       },
+       "url": "https://example.com/electric-parade",
+       "source": {
+        "name": "Marble Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-12T09:00:00Z",
+       "last_changed_at": "2026-11-12T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000032",
+       "title": "Plastic Weather",
+       "market": "sample",
+       "start_date": "2027-01-12",
+       "start_at": "2027-01-12T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "comedy",
+       "format": "performance",
+       "genres": [
+        "stand-up"
+       ],
+       "categories": [
+        "comedy"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000011",
+        "name": "The Side Door"
+       },
+       "url": "https://example.com/plastic-weather",
+       "source": {
+        "name": "The Side Door",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-29T09:00:00Z",
+       "last_changed_at": "2026-11-29T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000033",
+       "title": "Paper Signal",
+       "market": "sample",
+       "start_date": "2027-01-12",
+       "start_at": "2027-01-12T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2250,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/paper-signal",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-23T09:00:00Z",
+       "last_changed_at": "2026-11-23T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000034",
+       "title": "Hollow Mirrors",
+       "market": "sample",
+       "start_date": "2027-01-13",
+       "start_at": "2027-01-13T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/hollow-mirrors",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-16T09:00:00Z",
+       "last_changed_at": "2026-11-16T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000035",
+       "title": "Northern Pigeons",
+       "market": "sample",
+       "start_date": "2027-01-13",
+       "start_at": "2027-01-13T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "rock"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000007",
+        "name": "Tin Roof Hall"
+       },
+       "url": "https://example.com/northern-pigeons",
+       "source": {
+        "name": "Tin Roof Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-06T09:00:00Z",
+       "last_changed_at": "2026-12-06T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000036",
+       "title": "Electric Harbour",
+       "market": "sample",
+       "start_date": "2027-01-14",
+       "start_at": "2027-01-14T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/electric-harbour",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-12T09:00:00Z",
+       "last_changed_at": "2026-12-12T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000037",
+       "title": "Hollow Parade",
+       "market": "sample",
+       "start_date": "2027-01-14",
+       "start_at": "2027-01-14T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/hollow-parade",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-22T09:00:00Z",
+       "last_changed_at": "2026-11-22T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000038",
+       "title": "Distant Weather",
+       "market": "sample",
+       "start_date": "2027-01-14",
+       "start_at": "2027-01-14T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1800,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "rock"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000009",
+        "name": "Heron Stage"
+       },
+       "url": "https://example.com/distant-weather",
+       "source": {
+        "name": "Heron Stage",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-25T09:00:00Z",
+       "last_changed_at": "2026-11-25T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000039",
+       "title": "Velvet Weather",
+       "market": "sample",
+       "start_date": "2027-01-14",
+       "start_at": "2027-01-14T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "comedy",
+       "format": "performance",
+       "genres": [
+        "stand-up"
+       ],
+       "categories": [
+        "comedy"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000011",
+        "name": "The Side Door"
+       },
+       "url": "https://example.com/velvet-weather",
+       "source": {
+        "name": "The Side Door",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-18T09:00:00Z",
+       "last_changed_at": "2026-11-18T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000040",
+       "title": "Midnight Mirrors",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/midnight-mirrors",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-08T09:00:00Z",
+       "last_changed_at": "2026-12-08T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000041",
+       "title": "Northern Static",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/northern-static",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-29T09:00:00Z",
+       "last_changed_at": "2026-11-29T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000042",
+       "title": "Northern Parade",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/northern-parade",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-24T09:00:00Z",
+       "last_changed_at": "2026-12-24T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000043",
+       "title": "Electric Letters",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/electric-letters",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-06T09:00:00Z",
+       "last_changed_at": "2026-12-06T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000044",
+       "title": "Slow Tides",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/slow-tides",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-25T09:00:00Z",
+       "last_changed_at": "2026-11-25T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000045",
+       "title": "Velvet Tides",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": null,
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "pop"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000007",
+        "name": "Tin Roof Hall"
+       },
+       "url": "https://example.com/velvet-tides",
+       "source": {
+        "name": "Tin Roof Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-10-28T09:00:00Z",
+       "last_changed_at": "2026-10-28T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000046",
+       "title": "Copper Signal",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1450,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "pop"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000008",
+        "name": "The Quiet Engine"
+       },
+       "url": "https://example.com/copper-signal",
+       "source": {
+        "name": "The Quiet Engine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-15T09:00:00Z",
+       "last_changed_at": "2026-11-15T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000047",
+       "title": "Paper Signal",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 3900,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "classical"
+       ],
+       "categories": [
+        "music",
+        "classical_opera"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000010",
+        "name": "Marble Hall"
+       },
+       "url": "https://example.com/paper-signal",
+       "source": {
+        "name": "Marble Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-25T09:00:00Z",
+       "last_changed_at": "2026-11-25T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000048",
+       "title": "Velvet Static",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "comedy",
+       "format": "performance",
+       "genres": [
+        "stand-up"
+       ],
+       "categories": [
+        "comedy"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000011",
+        "name": "The Side Door"
+       },
+       "url": "https://example.com/velvet-static",
+       "source": {
+        "name": "The Side Door",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-10-30T09:00:00Z",
+       "last_changed_at": "2026-10-30T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000049",
+       "title": "Northern Static",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1700,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/northern-static",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-04T09:00:00Z",
+       "last_changed_at": "2026-12-04T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000050",
+       "title": "Distant Orchard",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/distant-orchard",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-20T09:00:00Z",
+       "last_changed_at": "2026-11-20T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000051",
+       "title": "Distant Machine",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/distant-machine",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-19T09:00:00Z",
+       "last_changed_at": "2026-11-19T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000052",
+       "title": "Golden Mirrors",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/golden-mirrors",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-21T09:00:00Z",
+       "last_changed_at": "2026-12-21T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000053",
+       "title": "Northern Harbour",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/northern-harbour",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-26T09:00:00Z",
+       "last_changed_at": "2026-11-26T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000054",
+       "title": "Second Orchard",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/second-orchard",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-21T09:00:00Z",
+       "last_changed_at": "2026-11-21T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000055",
+       "title": "Velvet Machine",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 3200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "pop"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000009",
+        "name": "Heron Stage"
+       },
+       "url": "https://example.com/velvet-machine",
+       "source": {
+        "name": "Heron Stage",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-06T09:00:00Z",
+       "last_changed_at": "2026-11-06T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000056",
+       "title": "Electric Garden",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2400,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "classical"
+       ],
+       "categories": [
+        "music",
+        "classical_opera"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000010",
+        "name": "Marble Hall"
+       },
+       "url": "https://example.com/electric-garden",
+       "source": {
+        "name": "Marble Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-02T09:00:00Z",
+       "last_changed_at": "2026-11-02T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000057",
+       "title": "Electric Letters",
+       "market": "sample",
+       "start_date": "2027-01-17",
+       "start_at": null,
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/electric-letters",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-28T09:00:00Z",
+       "last_changed_at": "2026-12-28T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000058",
+       "title": "Northern Harbour",
+       "market": "sample",
+       "start_date": "2027-01-17",
+       "start_at": "2027-01-17T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 3200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "indie"
+       ],
+       "categories": [
+        "music",
+        "pop_rock"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000009",
+        "name": "Heron Stage"
+       },
+       "url": "https://example.com/northern-harbour",
+       "source": {
+        "name": "Heron Stage",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-08T09:00:00Z",
+       "last_changed_at": "2026-11-08T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000059",
+       "title": "Paper Weather",
+       "market": "sample",
+       "start_date": "2027-01-17",
+       "start_at": null,
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "comedy",
+       "format": "performance",
+       "genres": [
+        "stand-up"
+       ],
+       "categories": [
+        "comedy"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000011",
+        "name": "The Side Door"
+       },
+       "url": "https://example.com/paper-weather",
+       "source": {
+        "name": "The Side Door",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-18T09:00:00Z",
+       "last_changed_at": "2026-11-18T09:00:00Z",
+       "extras": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

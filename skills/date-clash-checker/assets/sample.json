@@ -1,0 +1,785 @@
+{
+ "options": {
+  "date": "2027-01-23",
+  "category": "club_nights"
+ },
+ "readings": [
+  {
+   "read_on": "2027-01-04",
+   "windows": [
+    {
+     "from": "2027-01-23",
+     "to": "2027-01-23",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-100000000078",
+       "title": "Midnight Garden",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/midnight-garden",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2027-01-03T09:00:00Z",
+       "last_changed_at": "2027-01-03T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000079",
+       "title": "Golden Parade",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/golden-parade",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-16T09:00:00Z",
+       "last_changed_at": "2026-12-16T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000080",
+       "title": "Slow Orchard",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": null,
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/slow-orchard",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-26T09:00:00Z",
+       "last_changed_at": "2026-11-26T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000081",
+       "title": "Midnight Harbour",
+       "market": "sample",
+       "start_date": "2027-01-23",
+       "start_at": "2027-01-23T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/midnight-harbour",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-10T09:00:00Z",
+       "last_changed_at": "2026-12-10T09:00:00Z",
+       "extras": []
+      }
+     ]
+    },
+    {
+     "from": "2027-01-16",
+     "to": "2027-01-16",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-100000000050",
+       "title": "Distant Orchard",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/distant-orchard",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-20T09:00:00Z",
+       "last_changed_at": "2026-11-20T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000051",
+       "title": "Distant Machine",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/distant-machine",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-19T09:00:00Z",
+       "last_changed_at": "2026-11-19T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000052",
+       "title": "Golden Mirrors",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/golden-mirrors",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-21T09:00:00Z",
+       "last_changed_at": "2026-12-21T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000053",
+       "title": "Northern Harbour",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/northern-harbour",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-26T09:00:00Z",
+       "last_changed_at": "2026-11-26T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000054",
+       "title": "Second Orchard",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/second-orchard",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-21T09:00:00Z",
+       "last_changed_at": "2026-11-21T09:00:00Z",
+       "extras": []
+      }
+     ]
+    },
+    {
+     "from": "2027-01-30",
+     "to": "2027-01-30",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-100000000115",
+       "title": "Slow Garden",
+       "market": "sample",
+       "start_date": "2027-01-30",
+       "start_at": "2027-01-30T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/slow-garden",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-18T09:00:00Z",
+       "last_changed_at": "2026-12-18T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000116",
+       "title": "Plastic Harbour",
+       "market": "sample",
+       "start_date": "2027-01-30",
+       "start_at": "2027-01-30T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": null,
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/plastic-harbour",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-04T09:00:00Z",
+       "last_changed_at": "2026-12-04T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000117",
+       "title": "Hollow Signal",
+       "market": "sample",
+       "start_date": "2027-01-30",
+       "start_at": "2027-01-30T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000003",
+        "name": "Basement Fern"
+       },
+       "url": "https://example.com/hollow-signal",
+       "source": {
+        "name": "Basement Fern",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-14T09:00:00Z",
+       "last_changed_at": "2026-12-14T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000118",
+       "title": "Hollow Orchard",
+       "market": "sample",
+       "start_date": "2027-01-30",
+       "start_at": "2027-01-30T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/hollow-orchard",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-17T09:00:00Z",
+       "last_changed_at": "2026-12-17T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000119",
+       "title": "Plastic Tides",
+       "market": "sample",
+       "start_date": "2027-01-30",
+       "start_at": "2027-01-30T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/plastic-tides",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-29T09:00:00Z",
+       "last_changed_at": "2026-12-29T09:00:00Z",
+       "extras": []
+      }
+     ]
+    },
+    {
+     "from": "2027-01-09",
+     "to": "2027-01-09",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-100000000019",
+       "title": "Distant Orchard",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1500,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/distant-orchard",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-26T09:00:00Z",
+       "last_changed_at": "2026-11-26T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000020",
+       "title": "Golden Signal",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000004",
+        "name": "Warehouse Plum"
+       },
+       "url": "https://example.com/golden-signal",
+       "source": {
+        "name": "Warehouse Plum",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-14T09:00:00Z",
+       "last_changed_at": "2026-12-14T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000021",
+       "title": "Second Signal",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1200,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "techno"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000005",
+        "name": "Club Tangent"
+       },
+       "url": "https://example.com/second-signal",
+       "source": {
+        "name": "Club Tangent",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-20T09:00:00Z",
+       "last_changed_at": "2026-11-20T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000022",
+       "title": "Distant Weather",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 2000,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000006",
+        "name": "The Boiler Yard"
+       },
+       "url": "https://example.com/distant-weather",
+       "source": {
+        "name": "The Boiler Yard",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-25T09:00:00Z",
+       "last_changed_at": "2026-11-25T09:00:00Z",
+       "extras": []
+      }
+     ]
+    },
+    {
+     "from": "2027-02-06",
+     "to": "2027-02-06",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-100000000155",
+       "title": "Copper Letters",
+       "market": "sample",
+       "start_date": "2027-02-06",
+       "start_at": "2027-02-06T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "house"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000001",
+        "name": "The Lantern Room"
+       },
+       "url": "https://example.com/copper-letters",
+       "source": {
+        "name": "The Lantern Room",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-29T09:00:00Z",
+       "last_changed_at": "2026-12-29T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000156",
+       "title": "Paper Harbour",
+       "market": "sample",
+       "start_date": "2027-02-06",
+       "start_at": "2027-02-06T23:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1750,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "club night",
+       "genres": [
+        "disco"
+       ],
+       "categories": [
+        "music",
+        "club_nights"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000002",
+        "name": "Dock Nine"
+       },
+       "url": "https://example.com/paper-harbour",
+       "source": {
+        "name": "Dock Nine",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-11T09:00:00Z",
+       "last_changed_at": "2026-12-11T09:00:00Z",
+       "extras": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "options": {
+  "near": "Marble Hall, Little Orbit Theatre",
+  "from": "2027-01-04",
+  "to": "2027-01-17"
+ },
+ "readings": [
+  {
+   "read_on": "2027-01-04",
+   "windows": [
+    {
+     "from": "2027-01-04",
+     "to": "2027-01-17",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-100000000008",
+       "title": "Second Tides",
+       "market": "sample",
+       "start_date": "2027-01-07",
+       "start_at": "2027-01-07T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 2400,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "classical"
+       ],
+       "categories": [
+        "music",
+        "classical_opera"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000010",
+        "name": "Marble Hall"
+       },
+       "url": "https://example.com/second-tides",
+       "source": {
+        "name": "Marble Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-10-25T09:00:00Z",
+       "last_changed_at": "2026-10-25T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000025",
+       "title": "Hollow Weather",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": {
+        "amount": 3900,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "classical"
+       ],
+       "categories": [
+        "music",
+        "classical_opera"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000010",
+        "name": "Marble Hall"
+       },
+       "url": "https://example.com/hollow-weather",
+       "source": {
+        "name": "Marble Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-27T09:00:00Z",
+       "last_changed_at": "2026-11-27T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000031",
+       "title": "Electric Parade",
+       "market": "sample",
+       "start_date": "2027-01-11",
+       "start_at": "2027-01-11T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "selling_fast",
+       "price": null,
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "classical"
+       ],
+       "categories": [
+        "music",
+        "classical_opera"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000010",
+        "name": "Marble Hall"
+       },
+       "url": "https://example.com/electric-parade",
+       "source": {
+        "name": "Marble Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-12T09:00:00Z",
+       "last_changed_at": "2026-11-12T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000047",
+       "title": "Paper Signal",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 3900,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "classical"
+       ],
+       "categories": [
+        "music",
+        "classical_opera"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000010",
+        "name": "Marble Hall"
+       },
+       "url": "https://example.com/paper-signal",
+       "source": {
+        "name": "Marble Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-25T09:00:00Z",
+       "last_changed_at": "2026-11-25T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000056",
+       "title": "Electric Garden",
+       "market": "sample",
+       "start_date": "2027-01-16",
+       "start_at": "2027-01-16T20:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2400,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "music",
+       "format": "concert",
+       "genres": [
+        "classical"
+       ],
+       "categories": [
+        "music",
+        "classical_opera"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000010",
+        "name": "Marble Hall"
+       },
+       "url": "https://example.com/electric-garden",
+       "source": {
+        "name": "Marble Hall",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-02T09:00:00Z",
+       "last_changed_at": "2026-11-02T09:00:00Z",
+       "extras": []
+      }
+     ],
+     "place": "Marble Hall"
+    },
+    {
+     "from": "2027-01-04",
+     "to": "2027-01-17",
+     "next": null,
+     "complete": true,
+     "events": [
+      {
+       "id": "00000000-0000-4000-8000-100000000010",
+       "title": "Velvet Harbour",
+       "market": "sample",
+       "start_date": "2027-01-07",
+       "start_at": "2027-01-07T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": null,
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/velvet-harbour",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-25T09:00:00Z",
+       "last_changed_at": "2026-11-25T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000018",
+       "title": "Paper Signal",
+       "market": "sample",
+       "start_date": "2027-01-08",
+       "start_at": "2027-01-08T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": null,
+       "price": {
+        "amount": 2250,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/paper-signal",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-27T09:00:00Z",
+       "last_changed_at": "2026-11-27T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000027",
+       "title": "Second Signal",
+       "market": "sample",
+       "start_date": "2027-01-09",
+       "start_at": "2027-01-09T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2250,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/second-signal",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-03T09:00:00Z",
+       "last_changed_at": "2026-11-03T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000029",
+       "title": "Electric Pigeons",
+       "market": "sample",
+       "start_date": "2027-01-10",
+       "start_at": "2027-01-10T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "sold_out",
+       "price": null,
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/electric-pigeons",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-02T09:00:00Z",
+       "last_changed_at": "2026-11-02T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000033",
+       "title": "Paper Signal",
+       "market": "sample",
+       "start_date": "2027-01-12",
+       "start_at": "2027-01-12T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 2250,
+        "currency": "EUR",
+        "qualifier": "from"
+       },
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/paper-signal",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-11-23T09:00:00Z",
+       "last_changed_at": "2026-11-23T09:00:00Z",
+       "extras": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-100000000049",
+       "title": "Northern Static",
+       "market": "sample",
+       "start_date": "2027-01-15",
+       "start_at": "2027-01-15T19:00:00+01:00",
+       "end_date": null,
+       "status": "scheduled",
+       "availability": "on_sale",
+       "price": {
+        "amount": 1700,
+        "currency": "EUR",
+        "qualifier": "exact"
+       },
+       "subject": "theatre",
+       "format": "performance",
+       "genres": [
+        "theatre"
+       ],
+       "categories": [
+        "stage"
+       ],
+       "venue": {
+        "id": "00000000-0000-4000-8000-200000000012",
+        "name": "Little Orbit Theatre"
+       },
+       "url": "https://example.com/northern-static",
+       "source": {
+        "name": "Little Orbit Theatre",
+        "url": "https://example.com/agenda",
+        "attribution": null
+       },
+       "first_seen_at": "2026-12-04T09:00:00Z",
+       "last_changed_at": "2026-12-04T09:00:00Z",
+       "extras": []
+      }
+     ],
+     "place": "Little Orbit Theatre"
+    }
+   ]
+  }
+ ]
+}
