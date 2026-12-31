@@ -13,6 +13,7 @@
     "sync": "node tools/skills.mjs sync",
     "test": "node --test test/*.test.mjs"
   },
+  "files": ["bin", "skills"],
   "bin": {
     "event-data-skills": "bin/skills.mjs"
   }
