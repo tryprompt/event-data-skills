@@ -31,7 +31,7 @@ Open the HTML report in `prompt-reports/date-clash-checker/`, paste the Markdown
 | "Which evenings is there something on near us?" | The evenings to plan for, the start times, and the evenings with nothing listed. [Example](examples/evening-planner.md) | [`evening-planner`](skills/evening-planner/SKILL.md) |
 | "Which Saturday in January is best for our club night in Amsterdam?" | How your night stands among the Saturdays around it, or two nights side by side. [Example](examples/date-clash-checker.md) | [`date-clash-checker`](skills/date-clash-checker/SKILL.md) |
 | "We want to charge €24. What do places like ours ask?" | Where your price stands at the places you name, and every event it was compared with. [Example](examples/ticket-price-check.md) | [`ticket-price-check`](skills/ticket-price-check/SKILL.md) |
-| "Our club night is on 13 March. When do others put theirs online?" | How far ahead others list, counted back from your date. [Example](examples/announcement-timing.md) | [`announcement-timing`](skills/announcement-timing/SKILL.md) |
+| "Our club night is on 13 March. When do others put theirs online?" | When Prompt first saw similar events, counted back from your date. [Example](examples/announcement-timing.md) | [`announcement-timing`](skills/announcement-timing/SKILL.md) |
 | "Follow the concerts in Amsterdam from 15 to 24 January. What sold out?" | What is sold out now. Run it again on later days to see what changed. [Example](examples/sellout-tracker.md) | [`sellout-tracker`](skills/sellout-tracker/SKILL.md) |
 | "Which techno artists are near Amsterdam around 23 January, and could add a night?" | Who plays nearby in the days around it, with no show found that night. [Example](examples/artist-nearby.md) | [`artist-nearby`](skills/artist-nearby/SKILL.md) |
 | "Draft the events section of my Amsterdam newsletter for next weekend." | The events by day, with times, prices and links. [Example](examples/whats-on-newsletter.md) | [`whats-on-newsletter`](skills/whats-on-newsletter/SKILL.md) |
@@ -65,7 +65,7 @@ Use your own words.
 | City | "in Amsterdam" |
 | Dates | "next weekend", "the first half of March" |
 | Kind of event | "only comedy", "only club nights" |
-| A genre, place or name | "only techno", "only at a venue I name" |
+| A genre, place or name | "only techno", "only at the venue I name" |
 | The most it may cost | "spend at most 40 credits" |
 
 - **Which cities?** Ask "Which cities can I use?" The list is free, needs your key, and says how many
