@@ -16,13 +16,13 @@ const root = fileURLToPath(new URL("..", import.meta.url))
 
 /**
  * Installing a skill copies its own folder and nothing beside it, so each one carries its own copy
- * of shared/ and of the common steps in template/SKILL.md.
+ * of shared/ and of the common steps in template/SKILL.md.template.
  */
 function sync(name) {
   const skill = join(root, "skills", name)
   cpSync(join(root, "shared"), skill, { recursive: true })
   const instructions = join(skill, "SKILL.md")
-  const template = readFileSync(join(root, "template", "SKILL.md"), "utf8").replaceAll("{{name}}", name)
+  const template = readFileSync(join(root, "template", "SKILL.md.template"), "utf8").replaceAll("{{name}}", name)
   writeFileSync(instructions, withCommonParts(readFileSync(instructions, "utf8"), template))
   mkdirSync(join(skill, "assets"), { recursive: true })
   writeFileSync(join(skill, "assets", "sample.json"), sampleFor(name))
@@ -40,7 +40,7 @@ function create(name, title, about) {
   if (existsSync(join(root, "skills", name))) throw new Error(`skills/${name} already exists.`)
   const words = { name, title, about }
   const places = {
-    "SKILL.md": `skills/${name}/SKILL.md`,
+    "SKILL.md.template": `skills/${name}/SKILL.md`,
     "report.mjs": `skills/${name}/scripts/report.mjs`,
     "report.test.mjs": `test/${name}.test.mjs`,
   }

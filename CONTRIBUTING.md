@@ -9,13 +9,13 @@ You get a working skill with a sample, an example and tests. Then:
 1. Write your question in its `scripts/report.mjs`: which days to read, and how the events become a
    report. The city, the kind of event, the search and the credit limit are done for you.
 2. Fill in the `…` in its `SKILL.md`, in the words people would use. What every skill
-   shares comes from `template/SKILL.md`.
+   shares comes from `template/SKILL.md.template`.
 3. Add it to the table in the README, with a question someone would really ask.
 4. `npm run sync && npm test`
 
 Read no more days than the answer needs: each new event costs the person a credit.
 
-Change the shared instructions in `template/SKILL.md` and the files in `shared/` only there. `npm run sync` copies them into every skill, because installing
+Change the shared instructions in `template/SKILL.md.template` and the files in `shared/` only there. `npm run sync` copies them into every skill, because installing
 a skill takes its own folder and nothing beside it.
 
 Keep a `SKILL.md` short, about 350 words with its header: say what a good answer is and what the assistant cannot know, not how to work.

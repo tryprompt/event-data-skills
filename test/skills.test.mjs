@@ -17,7 +17,7 @@ const CITIES = [
   { key: "lisbon", name: "Lisbon", country: "PT", timezone: "Europe/Lisbon", events: 0 },
 ]
 const KEY = "a-test-key"
-const TEMPLATE = readFileSync(join(root, "template/SKILL.md"), "utf8")
+const TEMPLATE = readFileSync(join(root, "template/SKILL.md.template"), "utf8")
 
 for (const name of readdirSync(join(root, "skills"))) {
   describe(name, async () => {
